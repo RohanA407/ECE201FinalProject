@@ -1,0 +1,709 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Siemens/HDS_2024.1/bin
+Eaddition
+Z0 w1796239216
+Z1 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z4 dC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/modelsim/work
+Z5 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd
+Z6 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd
+l0
+L14
+VI?C@`RAeGI0X^FSM^eDzo3
+!s100 c1cRfA2FGP7K>k@CT=@6T0
+Z7 OV;C;10.5b;63
+33
+Z8 !s110 1796242804
+!i10b 1
+Z9 !s108 1796242804.000000
+Z10 !s90 -work|my_project4_lib|-nologo|-2008|-f|C:/Users/rsa57/AppData/Local/Temp/Files2|
+Z11 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd|
+!i113 1
+Z12 o-nologo -work my_project4_lib -2008
+Z13 tExplicit 1 CvgOpt 0
+Abehav
+R1
+R2
+R3
+DEx4 work 8 addition 0 22 I?C@`RAeGI0X^FSM^eDzo3
+l23
+L22
+VD9S]Z1CJIGDBl;6^>AT>T2
+!s100 ;cYIhk<3[QHToIAF][C9m0
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Ealu
+Z14 w1796242638
+R1
+R2
+R3
+R4
+Z15 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd
+Z16 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd
+l0
+L13
+VQhFbK<<8E6f^4_;ZJ;3`T3
+!s100 hzQ<7k_eobnEE;n2DD7i^0
+R7
+31
+R8
+!i10b 1
+R9
+Z17 !s90 -work|my_project4_lib|-nologo|-93|-f|C:/Users/rsa57/AppData/Local/Temp/Files3|
+Z18 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/datapath_struct.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd|
+!i113 1
+Z19 o-nologo -work my_project4_lib -93
+R13
+Astruct
+DEx15 my_project4_lib 11 subtraction 0 22 noKB2KD]6;`9QS]6=k;]71
+Z20 DEx15 my_project4_lib 7 mux3to8 0 22 ZdUO^]akXoY6c9m2;@72j1
+DEx15 my_project4_lib 9 logicalor 0 22 YTRo0m4?zQ4L<e[jIaGck3
+DEx15 my_project4_lib 10 logicaland 0 22 3Gii?W1FUQ4bR1?ZcE34M0
+DEx15 my_project4_lib 8 addition 0 22 I?C@`RAeGI0X^FSM^eDzo3
+DEx15 my_project4_lib 9 inversion 0 22 llV8<8Tk_EJ0O7:kH[Pdo1
+DEx4 work 3 alu 0 22 QhFbK<<8E6f^4_;ZJ;3`T3
+R1
+R2
+R3
+l114
+L40
+VfgJM<eFT5W>LK7HC>cjRL3
+!s100 1degcF:jL]8gOoYR<^]D>3
+R7
+31
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R19
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 3 alu 0 22 0XMU2Xz<Tj0nGKRfB`W8I1
+l24
+L23
+VBLUoc^5P8QT>ACzTH9PV=0
+!s100 me9R_a9P`UOWg^[9`PIo=3
+R7
+33
+!s110 1796070394
+!i10b 1
+!s108 1796070394.000000
+Z21 !s90 -work|my_project4_lib|-nologo|-2008|-f|C:/Users/rsa57/AppData/Local/Temp/Files0|
+!s107 C:/HDS/my_project4/my_project4_lib/hdl/ALU_behav.vhd|
+!i113 1
+R12
+R13
+FC:/HDS/my_project4/my_project4_lib/hdl/ALU_behav.vhd
+w1796070392
+8C:/HDS/my_project4/my_project4_lib/hdl/ALU_behav.vhd
+dC:/HDS/my_project4/my_project4_lib/modelsim/work
+Ecpu
+Z22 w1796253111
+R1
+R2
+R3
+R4
+Z23 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd
+Z24 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd
+l0
+L13
+V@md9@<K:4TOZ`7@m9ld<J3
+!s100 VV6DVYiC4_U>mSnDL6f8d3
+R7
+31
+Z25 !s110 1796253112
+!i10b 1
+Z26 !s108 1796253111.000000
+Z27 !s90 -work|my_project4_lib|-nologo|-93|-f|C:/Users/rsa57/AppData/Local/Temp/Files0|
+Z28 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd|
+!i113 1
+R19
+R13
+Astruct
+Z29 DEx15 my_project4_lib 14 register9bitx8 0 22 >b<I?<OQPQlcX7DVhFPC=2
+Z30 DEx15 my_project4_lib 12 register9bit 0 22 i5gYSFkbYHVe02aM@eYSS3
+Z31 DEx15 my_project4_lib 7 mux4to1 0 22 iXoGYl18J5gTXd;a^fodX1
+Z32 DEx15 my_project4_lib 3 gnd 0 22 VY_FVeIcjzFYb_h`W54^:0
+Z33 DEx15 my_project4_lib 3 fsm 0 22 Pe4Eec0AF8PlXCG[6z`731
+Z34 DEx15 my_project4_lib 3 alu 0 22 QhFbK<<8E6f^4_;ZJ;3`T3
+Z35 DEx4 work 3 cpu 0 22 @md9@<K:4TOZ`7@m9ld<J3
+R1
+R2
+R3
+l135
+L41
+Z36 VXXVST9]Il5>YMcNP_lI?[2
+Z37 !s100 m^8E;iDHR?WebEm;?@h@b1
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R19
+R13
+Edatapath
+Z38 w1796242804
+R1
+R2
+R3
+R4
+Z39 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/datapath_struct.vhd
+Z40 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/datapath_struct.vhd
+l0
+L13
+VoA_m9g;bD_bkTbS_M9z>X0
+!s100 H863zUVUNQIfl72eG5bd`0
+R7
+31
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R19
+R13
+Astruct
+R29
+R30
+R31
+R33
+R34
+DEx4 work 8 datapath 0 22 oA_m9g;bD_bkTbS_M9z>X0
+R1
+R2
+R3
+l128
+L41
+VTE^]Ih6WfPAVKhdPAo5=11
+!s100 HhY]>MoYb0Hmf`=5BWbh33
+R7
+31
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 1
+R19
+R13
+Edecoder3to8
+R0
+R1
+R2
+R3
+R4
+Z41 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd
+Z42 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd
+l0
+L14
+Vnh38US_mZo@ockcR95DDd3
+!s100 VUUULmF6<9zA;@JjZ`G890
+R7
+33
+R8
+!i10b 1
+R9
+R21
+Z43 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd|
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 11 decoder3to8 0 22 nh38US_mZo@ockcR95DDd3
+l24
+L23
+VdnXDTI6Lk5<X8Fnn>j>kN2
+!s100 5zCUKXQ2iDc9X_eWZYTR33
+R7
+33
+R8
+!i10b 1
+R9
+R21
+R43
+!i113 1
+R12
+R13
+Edflipflop
+R0
+R1
+R2
+R3
+R4
+Z44 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd
+Z45 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd
+l0
+L14
+V^>WK@kV`9jMOSYJlIdCg[0
+!s100 Ynf6Q=[4bakN@cZWZJ`>X3
+R7
+33
+Z46 !s110 1796242564
+!i10b 1
+Z47 !s108 1796242564.000000
+R21
+Z48 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd|
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 9 dflipflop 0 22 ^>WK@kV`9jMOSYJlIdCg[0
+l25
+L24
+VlZ>?4Xn:lU4^P9og8iNkF1
+!s100 i>TcS1iA6gOTR`d<XkX:j2
+R7
+33
+R46
+!i10b 1
+R47
+R21
+R48
+!i113 1
+R12
+R13
+Efsm
+R22
+R1
+R2
+R3
+R4
+Z49 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd
+Z50 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd
+l0
+L13
+VPe4Eec0AF8PlXCG[6z`731
+!s100 Un]5Zdf^Tm;cH_Q26`?HS3
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R19
+R13
+Afsm
+Z51 DEx4 work 3 fsm 0 22 Pe4Eec0AF8PlXCG[6z`731
+R1
+R2
+R3
+l65
+L47
+Vh_:B4WKYje_;L=ba8zJT<3
+!s100 dnO`m@0lDW8HM33c<O:d>0
+R7
+31
+R25
+!i10b 1
+R26
+R27
+R28
+!i113 1
+R19
+R13
+Egnd
+Z52 w1796246994
+R1
+R2
+R3
+R4
+Z53 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/GND_behav.vhd
+Z54 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/GND_behav.vhd
+l0
+L14
+VVY_FVeIcjzFYb_h`W54^:0
+!s100 7m>n_6=G[[5?JWKL:^XB41
+R7
+33
+Z55 !s110 1796247030
+!i10b 1
+Z56 !s108 1796247030.000000
+R21
+Z57 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/GND_behav.vhd|
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 3 gnd 0 22 VY_FVeIcjzFYb_h`W54^:0
+l22
+L21
+VzONifAl`Id`k2[[d8K2J=2
+!s100 EbL3SOVX]fFC11LS2CP8=2
+R7
+33
+R55
+!i10b 1
+R56
+R21
+R57
+!i113 1
+R12
+R13
+Einversion
+R0
+R1
+R2
+R3
+R4
+Z58 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd
+Z59 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd
+l0
+L14
+VllV8<8Tk_EJ0O7:kH[Pdo1
+!s100 RONhUZDDzKP97XMn1jMR11
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 9 inversion 0 22 llV8<8Tk_EJ0O7:kH[Pdo1
+l23
+L22
+Vdbhjo]c9`?6`oo`Y9e^?M2
+!s100 @`LA0LG@YkB<kPOa0fcAb1
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Elogicaland
+R0
+R1
+R2
+R3
+R4
+Z60 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd
+Z61 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd
+l0
+L14
+V3Gii?W1FUQ4bR1?ZcE34M0
+!s100 ;de:dG?ePW6NTW;^<jXd90
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 10 logicaland 0 22 3Gii?W1FUQ4bR1?ZcE34M0
+l23
+L22
+VY<QM3S`k79InXDaBEGAl31
+!s100 zN:3QFRbB7Zn6CAlV?YK[0
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Elogicalor
+R0
+R1
+R2
+R3
+R4
+Z62 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd
+Z63 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd
+l0
+L14
+VYTRo0m4?zQ4L<e[jIaGck3
+!s100 igO;O^K7bTd[=j51f;5HH1
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 9 logicalor 0 22 YTRo0m4?zQ4L<e[jIaGck3
+l23
+L22
+VPIVPa[2Fa2<0D41?8k]Tc0
+!s100 oWN?V80M@Woc@OA=WF[DU2
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Emux3to8
+R0
+R1
+R2
+R3
+R4
+Z64 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd
+Z65 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd
+l0
+L14
+VZdUO^]akXoY6c9m2;@72j1
+!s100 Q;[JLi9lz<LkHOES`J;AT0
+R7
+33
+R8
+!i10b 1
+R9
+R21
+R43
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 7 mux3to8 0 22 ZdUO^]akXoY6c9m2;@72j1
+l24
+L23
+VbPzcchKcXDRY[F[^L6Y;L0
+!s100 g`H1X:^HiF>^k9nj8nA:83
+R7
+33
+R8
+!i10b 1
+R9
+R21
+R43
+!i113 1
+R12
+R13
+Emux4to1
+R0
+R1
+R2
+R3
+R4
+Z66 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd
+Z67 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd
+l0
+L14
+ViXoGYl18J5gTXd;a^fodX1
+!s100 OfjbD2HKK0OP>Z;82WY6Q2
+R7
+33
+R8
+!i10b 1
+R9
+R21
+R43
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 7 mux4to1 0 22 iXoGYl18J5gTXd;a^fodX1
+l24
+L23
+V]@?o^JDbWiLOSHE^B07gQ2
+!s100 ^e>chh71Na0WiR0I7fnV00
+R7
+33
+R8
+!i10b 1
+R9
+R21
+R43
+!i113 1
+R12
+R13
+Eregister9bit
+R0
+R1
+R2
+R3
+R4
+Z68 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd
+Z69 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd
+l0
+L14
+Vi5gYSFkbYHVe02aM@eYSS3
+!s100 :?SgblmT4zPCeIUD214F63
+R7
+33
+R46
+!i10b 1
+R47
+R21
+R48
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 12 register9bit 0 22 i5gYSFkbYHVe02aM@eYSS3
+l36
+L24
+Vc6[I0le:9BbJ2kV<JENSo3
+!s100 mPEoYOV`lOb?2`njQS5OU0
+R7
+33
+R46
+!i10b 1
+R47
+R21
+R48
+!i113 1
+R12
+R13
+Eregister9bitx8
+Z70 w1796244157
+R1
+R2
+R3
+R4
+Z71 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd
+Z72 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd
+l0
+L13
+V>b<I?<OQPQlcX7DVhFPC=2
+!s100 SmI;3>L@9GB9NNJDC`Gd53
+R7
+31
+Z73 !s110 1796244157
+!i10b 1
+Z74 !s108 1796244157.000000
+R27
+Z75 !s107 C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd|C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd|
+!i113 1
+R19
+R13
+Astruct
+R30
+R20
+DEx15 my_project4_lib 11 decoder3to8 0 22 nh38US_mZo@ockcR95DDd3
+DEx4 work 14 register9bitx8 0 22 >b<I?<OQPQlcX7DVhFPC=2
+R1
+R2
+R3
+l113
+L43
+VFZdC5Ak4@GXcFNi2U6IIU1
+!s100 Moja^P4?l[<KC4JUKY2I^2
+R7
+31
+R73
+!i10b 1
+R74
+R27
+R75
+!i113 1
+R19
+R13
+Esubtraction
+Z76 w1796239642
+R1
+R2
+R3
+R4
+Z77 8C:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd
+Z78 FC:/Users/rsa57/Desktop/piss/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd
+l0
+L14
+VnoKB2KD]6;`9QS]6=k;]71
+!s100 eQfk5=JTSAOcj8i80:`K12
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Abehav
+R1
+R2
+R3
+DEx4 work 11 subtraction 0 22 noKB2KD]6;`9QS]6=k;]71
+l23
+L22
+VCVVkfI6NV?^jj^ji<:EDW3
+!s100 6>f[XB5ZL5nIH1o8l5HEG1
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13

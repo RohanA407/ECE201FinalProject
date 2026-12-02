@@ -1,0 +1,4 @@
+[hds_settings]
+version = 3
+[shared]
+others = $HDS_TEAM_HOME/shared.hdp
