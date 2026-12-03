@@ -1,0 +1,13 @@
+
+State Machine - |CPU|FSM:U_2|current_state
+Name current_state.ALU_writeback current_state.Inversion current_state.Logical_and current_state.Logical_or current_state.Subtract current_state.Add current_state.Get_op_a current_state.mv current_state.mvi current_state.Fetch 
+current_state.Fetch 0 0 0 0 0 0 0 0 0 0 
+current_state.mvi 0 0 0 0 0 0 0 0 1 1 
+current_state.mv 0 0 0 0 0 0 0 1 0 1 
+current_state.Get_op_a 0 0 0 0 0 0 1 0 0 1 
+current_state.Add 0 0 0 0 0 1 0 0 0 1 
+current_state.Subtract 0 0 0 0 1 0 0 0 0 1 
+current_state.Logical_or 0 0 0 1 0 0 0 0 0 1 
+current_state.Logical_and 0 0 1 0 0 0 0 0 0 1 
+current_state.Inversion 0 1 0 0 0 0 0 0 0 1 
+current_state.ALU_writeback 1 0 0 0 0 0 0 0 0 1 

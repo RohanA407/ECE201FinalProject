@@ -1,0 +1,1 @@
+ -do C:/Users/rsa57/Desktop/cpu_test.do.txt -L my_project4_lib -l ../transcript.txt -i -t ns -multisource_delay latest +typdelays my_project4_lib.CPU(struct)

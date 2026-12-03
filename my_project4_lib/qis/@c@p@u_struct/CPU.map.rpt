@@ -1,0 +1,428 @@
+Analysis & Synthesis report for CPU
+Thu Dec 03 14:36:18 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. State Machine - |CPU|FSM:U_2|current_state
+  9. Registers Removed During Synthesis
+ 10. General Register Statistics
+ 11. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 12. Post-Synthesis Netlist Statistics for Top Partition
+ 13. Elapsed Time Per Partition
+ 14. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++------------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Thu Dec 03 14:36:18 2026       ;
+; Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Revision Name                      ; CPU                                         ;
+; Top-level Entity Name              ; CPU                                         ;
+; Family                             ; MAX 10                                      ;
+; Total logic elements               ; 11                                          ;
+;     Total combinational functions  ; 8                                           ;
+;     Dedicated logic registers      ; 8                                           ;
+; Total registers                    ; 8                                           ;
+; Total pins                         ; 13                                          ;
+; Total virtual pins                 ; 0                                           ;
+; Total memory bits                  ; 0                                           ;
+; Embedded Multiplier 9-bit elements ; 0                                           ;
+; Total PLLs                         ; 0                                           ;
+; UFM blocks                         ; 0                                           ;
+; ADC blocks                         ; 0                                           ;
++------------------------------------+---------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; 10m50daf484c7g     ;                    ;
+; Top-level entity name                                            ; CPU                ; CPU                ;
+; Family name                                                      ; max 10             ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 32          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 16          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.0%      ;
+;     Processors 3-16        ;   0.0%      ;
++----------------------------+-------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                      ;
++-------------------------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path    ; Used in Netlist ; File Type       ; File Name with Absolute Path                                                            ; Library ;
++-------------------------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------+---------+
+; ../../hdl/Dflipflop_behav.vhd       ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd       ;         ;
+; ../../hdl/register9bit_behav.vhd    ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd    ;         ;
+; ../../hdl/mux4to1_behav.vhd         ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd         ;         ;
+; ../../hdl/mux3to8_behav.vhd         ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd         ;         ;
+; ../../hdl/decoder3to8_behav.vhd     ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd     ;         ;
+; ../../hdl/register9bitx8_struct.vhd ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd ;         ;
+; ../../hdl/fsm_fsm.vhd               ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd               ;         ;
+; ../../hdl/Inversion_behav.vhd       ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd       ;         ;
+; ../../hdl/logicalAnd_behav.vhd      ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd      ;         ;
+; ../../hdl/logicalOr_behav.vhd       ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd       ;         ;
+; ../../hdl/addition_behav.vhd        ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd        ;         ;
+; ../../hdl/subtraction_behav.vhd     ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd     ;         ;
+; ../../hdl/alu_struct.vhd            ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd            ;         ;
+; ../../hdl/cpu_struct.vhd            ; yes             ; User VHDL File  ; C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd            ;         ;
++-------------------------------------+-----------------+-----------------+-----------------------------------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                               ;
++---------------------------------------------+-----------------------------+
+; Resource                                    ; Usage                       ;
++---------------------------------------------+-----------------------------+
+; Estimated Total logic elements              ; 11                          ;
+;                                             ;                             ;
+; Total combinational functions               ; 8                           ;
+; Logic element usage by number of LUT inputs ;                             ;
+;     -- 4 input functions                    ; 4                           ;
+;     -- 3 input functions                    ; 3                           ;
+;     -- <=2 input functions                  ; 1                           ;
+;                                             ;                             ;
+; Logic elements by mode                      ;                             ;
+;     -- normal mode                          ; 8                           ;
+;     -- arithmetic mode                      ; 0                           ;
+;                                             ;                             ;
+; Total registers                             ; 8                           ;
+;     -- Dedicated logic registers            ; 8                           ;
+;     -- I/O registers                        ; 0                           ;
+;                                             ;                             ;
+; I/O pins                                    ; 13                          ;
+;                                             ;                             ;
+; Embedded Multiplier 9-bit elements          ; 0                           ;
+;                                             ;                             ;
+; Maximum fan-out node                        ; FSM:U_2|current_state.Fetch ;
+; Maximum fan-out                             ; 8                           ;
+; Total fan-out                               ; 73                          ;
+; Average fan-out                             ; 1.74                        ;
++---------------------------------------------+-----------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                      ;
++-----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+-----------------------------------------------------------------+--------------+--------------+
+; Compilation Hierarchy Node                          ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                             ; Entity Name  ; Library Name ;
++-----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+-----------------------------------------------------------------+--------------+--------------+
+; |CPU                                                ; 8 (0)               ; 8 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 13   ; 0            ; 0          ; |CPU                                                            ; CPU          ; work         ;
+;    |FSM:U_2|                                        ; 8 (8)               ; 5 (5)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |CPU|FSM:U_2                                                    ; FSM          ; work         ;
+;    |register9bit:I|                                 ; 0 (0)               ; 3 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |CPU|register9bit:I                                             ; register9bit ; work         ;
+;       |Dflipflop:\fill_registers:6:fill_register_i| ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |CPU|register9bit:I|Dflipflop:\fill_registers:6:fill_register_i ; Dflipflop    ; work         ;
+;       |Dflipflop:\fill_registers:7:fill_register_i| ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |CPU|register9bit:I|Dflipflop:\fill_registers:7:fill_register_i ; Dflipflop    ; work         ;
+;       |Dflipflop:\fill_registers:8:fill_register_i| ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |CPU|register9bit:I|Dflipflop:\fill_registers:8:fill_register_i ; Dflipflop    ; work         ;
++-----------------------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+-----------------------------------------------------------------+--------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
+Encoding Type:  One-Hot
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; State Machine - |CPU|FSM:U_2|current_state                                                                                                                                                                                                                                    ;
++-----------------------------+-----------------------------+-------------------------+---------------------------+--------------------------+------------------------+-------------------+------------------------+------------------+-------------------+---------------------+
+; Name                        ; current_state.ALU_writeback ; current_state.Inversion ; current_state.Logical_and ; current_state.Logical_or ; current_state.Subtract ; current_state.Add ; current_state.Get_op_a ; current_state.mv ; current_state.mvi ; current_state.Fetch ;
++-----------------------------+-----------------------------+-------------------------+---------------------------+--------------------------+------------------------+-------------------+------------------------+------------------+-------------------+---------------------+
+; current_state.Fetch         ; 0                           ; 0                       ; 0                         ; 0                        ; 0                      ; 0                 ; 0                      ; 0                ; 0                 ; 0                   ;
+; current_state.mvi           ; 0                           ; 0                       ; 0                         ; 0                        ; 0                      ; 0                 ; 0                      ; 0                ; 1                 ; 1                   ;
+; current_state.mv            ; 0                           ; 0                       ; 0                         ; 0                        ; 0                      ; 0                 ; 0                      ; 1                ; 0                 ; 1                   ;
+; current_state.Get_op_a      ; 0                           ; 0                       ; 0                         ; 0                        ; 0                      ; 0                 ; 1                      ; 0                ; 0                 ; 1                   ;
+; current_state.Add           ; 0                           ; 0                       ; 0                         ; 0                        ; 0                      ; 1                 ; 0                      ; 0                ; 0                 ; 1                   ;
+; current_state.Subtract      ; 0                           ; 0                       ; 0                         ; 0                        ; 1                      ; 0                 ; 0                      ; 0                ; 0                 ; 1                   ;
+; current_state.Logical_or    ; 0                           ; 0                       ; 0                         ; 1                        ; 0                      ; 0                 ; 0                      ; 0                ; 0                 ; 1                   ;
+; current_state.Logical_and   ; 0                           ; 0                       ; 1                         ; 0                        ; 0                      ; 0                 ; 0                      ; 0                ; 0                 ; 1                   ;
+; current_state.Inversion     ; 0                           ; 1                       ; 0                         ; 0                        ; 0                      ; 0                 ; 0                      ; 0                ; 0                 ; 1                   ;
+; current_state.ALU_writeback ; 1                           ; 0                       ; 0                         ; 0                        ; 0                      ; 0                 ; 0                      ; 0                ; 0                 ; 1                   ;
++-----------------------------+-----------------------------+-------------------------+---------------------------+--------------------------+------------------------+-------------------+------------------------+------------------+-------------------+---------------------+
+
+
++------------------------------------------------------------+
+; Registers Removed During Synthesis                         ;
++---------------------------------------+--------------------+
+; Register name                         ; Reason for Removal ;
++---------------------------------------+--------------------+
+; FSM:U_2|current_state.Add             ; Lost fanout        ;
+; FSM:U_2|current_state.Subtract        ; Lost fanout        ;
+; FSM:U_2|current_state.Logical_or      ; Lost fanout        ;
+; FSM:U_2|current_state.Logical_and     ; Lost fanout        ;
+; FSM:U_2|current_state.Inversion       ; Lost fanout        ;
+; Total Number of Removed Registers = 5 ;                    ;
++---------------------------------------+--------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 8     ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 8     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 8     ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; No         ; |CPU|FSM:U_2|next_state    ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |CPU|FSM:U_2|current_state ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 13                          ;
+; cycloneiii_ff         ; 8                           ;
+;     ENA CLR           ; 8                           ;
+; cycloneiii_lcell_comb ; 9                           ;
+;     normal            ; 9                           ;
+;         1 data inputs ; 1                           ;
+;         2 data inputs ; 1                           ;
+;         3 data inputs ; 3                           ;
+;         4 data inputs ; 4                           ;
+;                       ;                             ;
+; Max LUT depth         ; 2.00                        ;
+; Average LUT depth     ; 1.30                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:00     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Copyright (C) 2018  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details.
+    Info: Processing started: Thu Dec 03 14:36:00 2026
+Info: Command: quartus_map CPU --optimize=balanced --state_machine_encoding=auto --enable_register_retiming=off --enable_wysiwyg_resynthesis=off --ignore_carry_buffers=off --ignore_cascade_buffers=off --write_settings_files=on --family="max 10" --part=10m50daf484c7g
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 24 processors detected
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/dflipflop_behav.vhd
+    Info (12022): Found design unit 1: Dflipflop-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd Line: 24
+    Info (12023): Found entity 1: Dflipflop File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/register9bit_behav.vhd
+    Info (12022): Found design unit 1: register9bit-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd Line: 24
+    Info (12023): Found entity 1: register9bit File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/mux4to1_behav.vhd
+    Info (12022): Found design unit 1: mux4to1-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd Line: 23
+    Info (12023): Found entity 1: mux4to1 File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux4to1_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/mux3to8_behav.vhd
+    Info (12022): Found design unit 1: mux3to8-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd Line: 23
+    Info (12023): Found entity 1: mux3to8 File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/mux3to8_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/decoder3to8_behav.vhd
+    Info (12022): Found design unit 1: decoder3to8-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd Line: 23
+    Info (12023): Found entity 1: decoder3to8 File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/decoder3to8_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/register9bitx8_struct.vhd
+    Info (12022): Found design unit 1: register9bitx8-struct File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd Line: 43
+    Info (12023): Found entity 1: register9bitx8 File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd Line: 13
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/fsm_fsm.vhd
+    Info (12022): Found design unit 1: FSM-fsm File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd Line: 47
+    Info (12023): Found entity 1: FSM File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/fsm_fsm.vhd Line: 13
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/inversion_behav.vhd
+    Info (12022): Found design unit 1: Inversion-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd Line: 22
+    Info (12023): Found entity 1: Inversion File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Inversion_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/logicaland_behav.vhd
+    Info (12022): Found design unit 1: logicalAnd-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd Line: 22
+    Info (12023): Found entity 1: logicalAnd File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalAnd_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/logicalor_behav.vhd
+    Info (12022): Found design unit 1: logicalOr-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd Line: 22
+    Info (12023): Found entity 1: logicalOr File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/logicalOr_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/addition_behav.vhd
+    Info (12022): Found design unit 1: addition-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd Line: 22
+    Info (12023): Found entity 1: addition File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/addition_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/subtraction_behav.vhd
+    Info (12022): Found design unit 1: subtraction-behav File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd Line: 22
+    Info (12023): Found entity 1: subtraction File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/subtraction_behav.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/alu_struct.vhd
+    Info (12022): Found design unit 1: ALU-struct File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 40
+    Info (12023): Found entity 1: ALU File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 13
+Info (12021): Found 2 design units, including 1 entities, in source file /users/rsa57/desktop/ece201finalproject/my_project4_lib/hdl/cpu_struct.vhd
+    Info (12022): Found design unit 1: CPU-struct File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 41
+    Info (12023): Found entity 1: CPU File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 13
+Info (12127): Elaborating entity "CPU" for the top level hierarchy
+Info (12128): Elaborating entity "ALU" for hierarchy "ALU:U_3" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 131
+Info (12128): Elaborating entity "Inversion" for hierarchy "ALU:U_3|Inversion:U_1" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 117
+Info (12128): Elaborating entity "addition" for hierarchy "ALU:U_3|addition:U_4" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 123
+Info (12128): Elaborating entity "logicalAnd" for hierarchy "ALU:U_3|logicalAnd:U_2" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 129
+Info (12128): Elaborating entity "logicalOr" for hierarchy "ALU:U_3|logicalOr:U_3" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 135
+Info (12128): Elaborating entity "mux3to8" for hierarchy "ALU:U_3|mux3to8:U_0" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 141
+Info (12128): Elaborating entity "subtraction" for hierarchy "ALU:U_3|subtraction:U_5" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/alu_struct.vhd Line: 154
+Info (12128): Elaborating entity "FSM" for hierarchy "FSM:U_2" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 138
+Info (12128): Elaborating entity "mux4to1" for hierarchy "mux4to1:Bus_mux" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 154
+Info (12128): Elaborating entity "register9bit" for hierarchy "register9bit:A" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 162
+Info (12128): Elaborating entity "Dflipflop" for hierarchy "register9bit:A|Dflipflop:\fill_registers:0:fill_register_i" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bit_behav.vhd Line: 38
+Warning (10492): VHDL Process Statement warning at Dflipflop_behav.vhd(28): signal "en" is read inside the Process Statement but isn't in the Process Statement's sensitivity list File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/Dflipflop_behav.vhd Line: 28
+Info (12128): Elaborating entity "register9bitx8" for hierarchy "register9bitx8:REGFILE" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 186
+Info (12128): Elaborating entity "decoder3to8" for hierarchy "register9bitx8:REGFILE|decoder3to8:U_9" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/register9bitx8_struct.vhd Line: 116
+Info (286030): Timing-Driven Synthesis is running
+Info (17049): 5 registers lost all their fanouts during netlist optimizations.
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 6 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "Data_in[0]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+    Warning (15610): No output dependent on input pin "Data_in[1]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+    Warning (15610): No output dependent on input pin "Data_in[2]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+    Warning (15610): No output dependent on input pin "Data_in[3]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+    Warning (15610): No output dependent on input pin "Data_in[4]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+    Warning (15610): No output dependent on input pin "Data_in[5]" File: C:/Users/rsa57/Desktop/ECE201FinalProject/my_project4_lib/hdl/cpu_struct.vhd Line: 15
+Info (21057): Implemented 24 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 12 input pins
+    Info (21059): Implemented 1 output pins
+    Info (21061): Implemented 11 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 10 warnings
+    Info: Peak virtual memory: 4938 megabytes
+    Info: Processing ended: Thu Dec 03 14:36:18 2026
+    Info: Elapsed time: 00:00:18
+    Info: Total CPU time (on all processors): 00:00:13
+
+

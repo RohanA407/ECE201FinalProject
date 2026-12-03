@@ -1,0 +1,37 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "Done",
+					"strict" : false
+				},
+				{
+					"name" : "clock",
+					"strict" : false
+				},
+				{
+					"name" : "reset",
+					"strict" : false
+				},
+				{
+					"name" : "Run",
+					"strict" : false
+				},
+				{
+					"name" : "Data_in[6]",
+					"strict" : false
+				},
+				{
+					"name" : "Data_in[7]",
+					"strict" : false
+				},
+				{
+					"name" : "Data_in[8]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

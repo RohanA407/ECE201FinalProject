@@ -1,0 +1,32 @@
+--
+-- VHDL Architecture my_project4_lib.ALU.behav
+--
+-- Created:
+--          by - rsa57.UNKNOWN (SSOE-MEAS-EM10)
+--          at - 15:07:11 11/30/2026
+--
+-- using Siemens HDL Designer(TM) 2024.1 Built on 24 Jan 2024 at 17:42:50
+--
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.std_logic_arith.all;
+
+ENTITY ALU IS
+  port(
+    opcode : in std_logic_vector(2 downto 0);
+    A,B : in std_logic_vector(8 downto 0);
+    result : out std_logic_vector(8 downto 0)
+  );
+END ENTITY ALU;
+
+--
+ARCHITECTURE behav OF ALU IS
+BEGIN
+result <= unsigned(A) + unsigned(B) when(opcode = "000");  
+result <= A or B when(opcode = "001");
+result <= A and B when(opcode = "010");
+result <= not A when(opcode = "011");
+
+
+END ARCHITECTURE behav;
+

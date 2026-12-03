@@ -1,0 +1,138 @@
+# vsim -f hds_args.tmp -no_autoacc -foreign "hdsInit C:/Siemens/HDS_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll" -pli ""C:/Siemens/HDS_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll"" 
+# Start time: 14:32:16 on Dec 03,2026
+# //  ModelSim DE-64 2024.1 Feb  1 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading my_project4_lib.cpu(struct)
+# Loading my_project4_lib.alu(struct)
+# Loading my_project4_lib.inversion(behav)
+# Loading my_project4_lib.addition(behav)
+# Loading my_project4_lib.logicaland(behav)
+# Loading my_project4_lib.logicalor(behav)
+# Loading my_project4_lib.mux3to8(behav)
+# Loading my_project4_lib.subtraction(behav)
+# Loading my_project4_lib.fsm(fsm)
+# Loading my_project4_lib.mux4to1(behav)
+# Loading my_project4_lib.register9bit(behav)
+# Loading my_project4_lib.dflipflop(behav)
+# Loading my_project4_lib.register9bitx8(struct)
+# Loading my_project4_lib.decoder3to8(behav)
+# Loading C:/Siemens/HDS_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll
+# do C:/Users/rsa57/Desktop/cpu_test.do.txt
+# Loading C:/Siemens/HDS_2024.1/resources/downstream/modelsim/ModelSim_64Bit.dll
+# ** UI-Msg (Warning): (vish-4014) No objects found matching '/cpu/RegFile_en'.
+# Executing ONERROR command at macro C:\Users\rsa57\Desktop\cpu_test.do.txt line 27
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 0  Instance: /cpu/U_3/U_5
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 0  Instance: /cpu/U_3/U_5
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 0  Instance: /cpu/U_3/U_4
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 0  Instance: /cpu/U_3/U_4
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 1  Instance: /cpu/U_3/U_4
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ns  Iteration: 1  Instance: /cpu/U_3/U_5
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# 0
+# 
+# End time: 14:32:45 on Dec 03,2026, Elapsed time: 0:00:29
+# Errors: 0, Warnings: 6
